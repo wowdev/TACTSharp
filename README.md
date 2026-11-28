@@ -10,7 +10,6 @@ Largely based on @bloerwald's memory-mapped file reading implementations.
 
 ## TODO for 1.0
 - Stabilize and lock-in API usage.
-- Support for encrypted products.
 - Support for specifying install tag priority (so e.g. the exe for WoW China can be extracted).
 - Test run on all available WoW CDN data to data starting at 6.0.
 - Automated tests.
