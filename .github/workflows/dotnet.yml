@@ -36,9 +36,9 @@ jobs:
     - name: Restore dependencies
       run: dotnet restore /p:Configuration=${{ matrix.config }}
     - name: Publish TACTTool
-      run: dotnet publish --configuration ${{ matrix.config }} --no-restore --self-contained TACTTool/TACTTool.csproj
+      run: dotnet publish --configuration ${{ matrix.config }} --no-restore --self-contained --framework net11.0 TACTTool/TACTTool.csproj
     - name: Publish TACTSharp
-      run: dotnet publish --configuration ${{ matrix.config }} --no-restore TACTSharp/TACTSharp.csproj
+      run: dotnet publish --configuration ${{ matrix.config }} --no-restore --framework net11.0 TACTSharp/TACTSharp.csproj
     - name: Test
       run: dotnet test --verbosity normal
     - name: Archive TACTTool Release
