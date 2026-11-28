@@ -44,7 +44,7 @@ jobs:
     - name: Archive TACTTool Release
       uses: thedoctor0/zip-release@main
       with:
-        directory: ${{ github.workspace }}/TACTTool/bin/Release/net11.0/${{ matrix.target }}/publish
+        directory: ${{ github.workspace }}/TACTTool/bin/Release/net10.0/${{ matrix.target }}/publish
         type: 'zip'
         filename: ${{ github.workspace }}/TACTTool-${{ matrix.config }}-${{ matrix.target }}.zip
     - name: Archive TACTSharp Release
